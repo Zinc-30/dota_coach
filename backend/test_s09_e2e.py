@@ -498,8 +498,7 @@ def main():
     except requests.ConnectionError:
         print(f"ERROR: Cannot connect to {BASE_URL}")
         print("Please start the backend first:")
-        print("  cd /Users/haoxin/claude_projects/dota_coach")
-        print("  python -m uvicorn backend.app:app --port 8000")
+        print("  uv run python -m uvicorn backend.app:app --port 8000")
         sys.exit(1)
 
     results = E2ETestResults()

@@ -1,0 +1,31 @@
+{
+  "total": 4,
+  "success": 3,
+  "failed": 1,
+  "files": [
+    {
+      "input": "/Users/haoxin/claude_projects/dota_coach/data/raw/s03_samples/sample_1080p.ppm",
+      "output": "/Users/haoxin/claude_projects/dota_coach/data/processed/s03_evidence/sample_1080p.s03.json",
+      "status": "success",
+      "error_code": null
+    },
+    {
+      "input": "/Users/haoxin/claude_projects/dota_coach/data/raw/s03_samples/sample_1440p.ppm",
+      "output": "/Users/haoxin/claude_projects/dota_coach/data/processed/s03_evidence/sample_1440p.s03.json",
+      "status": "success",
+      "error_code": null
+    },
+    {
+      "input": "/Users/haoxin/claude_projects/dota_coach/data/raw/s03_samples/sample_4k.ppm",
+      "output": "/Users/haoxin/claude_projects/dota_coach/data/processed/s03_evidence/sample_4k.s03.json",
+      "status": "success",
+      "error_code": null
+    },
+    {
+      "input": "/Users/haoxin/claude_projects/dota_coach/data/raw/s03_samples/sample_bad_aspect.ppm",
+      "output": "/Users/haoxin/claude_projects/dota_coach/data/processed/s03_evidence/sample_bad_aspect.s03.json",
+      "status": "failed",
+      "error_code": "S03_UNSUPPORTED_ASPECT_RATIO"
+    }
+  ]
+}

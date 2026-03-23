@@ -1,0 +1,497 @@
+{
+  "success": true,
+  "regions": {
+    "ability_pool": {
+      "x": 0.06,
+      "y": 0.62,
+      "w": 0.88,
+      "h": 0.24
+    },
+    "picked_area": {
+      "x": 0.05,
+      "y": 0.185,
+      "w": 0.9,
+      "h": 0.36
+    }
+  },
+  "slots": [
+    {
+      "slot_key": "ability_pool_1",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.0776,
+        "y": 0.6488,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 149,
+        "y": 701,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_2",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.1788,
+        "y": 0.6488,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 343,
+        "y": 701,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_3",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.28,
+        "y": 0.6488,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 538,
+        "y": 701,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_4",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.3812,
+        "y": 0.6488,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 732,
+        "y": 701,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_5",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.4824,
+        "y": 0.6488,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 926,
+        "y": 701,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_6",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.5836,
+        "y": 0.6488,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 1121,
+        "y": 701,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_7",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.6848,
+        "y": 0.6488,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 1315,
+        "y": 701,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_8",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.786,
+        "y": 0.6488,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 1509,
+        "y": 701,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_9",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.0776,
+        "y": 0.764,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 149,
+        "y": 825,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_10",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.1788,
+        "y": 0.764,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 343,
+        "y": 825,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_11",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.28,
+        "y": 0.764,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 538,
+        "y": 825,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_12",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.3812,
+        "y": 0.764,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 732,
+        "y": 825,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_13",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.4824,
+        "y": 0.764,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 926,
+        "y": 825,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_14",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.5836,
+        "y": 0.764,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 1121,
+        "y": 825,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_15",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.6848,
+        "y": 0.764,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 1315,
+        "y": 825,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "ability_pool_16",
+      "region_key": "ability_pool",
+      "bbox": {
+        "x": 0.786,
+        "y": 0.764,
+        "w": 0.0836,
+        "h": 0.0864
+      },
+      "roi": {
+        "x": 1509,
+        "y": 825,
+        "w": 161,
+        "h": 93
+      }
+    },
+    {
+      "slot_key": "picked_slot_1",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.068,
+        "y": 0.2138,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 131,
+        "y": 231,
+        "w": 276,
+        "h": 159
+      }
+    },
+    {
+      "slot_key": "picked_slot_2",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.2435,
+        "y": 0.2138,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 468,
+        "y": 231,
+        "w": 276,
+        "h": 159
+      }
+    },
+    {
+      "slot_key": "picked_slot_3",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.419,
+        "y": 0.2138,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 804,
+        "y": 231,
+        "w": 276,
+        "h": 159
+      }
+    },
+    {
+      "slot_key": "picked_slot_4",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.5945,
+        "y": 0.2138,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 1141,
+        "y": 231,
+        "w": 276,
+        "h": 159
+      }
+    },
+    {
+      "slot_key": "picked_slot_5",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.77,
+        "y": 0.2138,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 1478,
+        "y": 231,
+        "w": 276,
+        "h": 159
+      }
+    },
+    {
+      "slot_key": "picked_slot_6",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.068,
+        "y": 0.3902,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 131,
+        "y": 421,
+        "w": 276,
+        "h": 159
+      }
+    },
+    {
+      "slot_key": "picked_slot_7",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.2435,
+        "y": 0.3902,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 468,
+        "y": 421,
+        "w": 276,
+        "h": 159
+      }
+    },
+    {
+      "slot_key": "picked_slot_8",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.419,
+        "y": 0.3902,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 804,
+        "y": 421,
+        "w": 276,
+        "h": 159
+      }
+    },
+    {
+      "slot_key": "picked_slot_9",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.5945,
+        "y": 0.3902,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 1141,
+        "y": 421,
+        "w": 276,
+        "h": 159
+      }
+    },
+    {
+      "slot_key": "picked_slot_10",
+      "region_key": "picked_area",
+      "bbox": {
+        "x": 0.77,
+        "y": 0.3902,
+        "w": 0.144,
+        "h": 0.1476
+      },
+      "roi": {
+        "x": 1478,
+        "y": 421,
+        "w": 276,
+        "h": 159
+      }
+    }
+  ],
+  "diagnostics": {
+    "success": true,
+    "error_code": null,
+    "error_message": null,
+    "stage": "completed",
+    "input_meta": {
+      "width": 1920,
+      "height": 1080,
+      "channels": 3,
+      "format": "ppm",
+      "file_size_bytes": 23,
+      "source_file": "/Users/haoxin/claude_projects/dota_coach/data/raw/s03_samples/sample_1080p.ppm"
+    },
+    "profile": {
+      "candidate_profiles": [
+        "1080p",
+        "1440p",
+        "4k"
+      ],
+      "selected": "1080p",
+      "reference_width": 1920,
+      "reference_height": 1080
+    },
+    "anchor_findings": [
+      {
+        "name": "ability_pool_anchor",
+        "confidence": 1.0,
+        "expected_bbox": {
+          "x": 0.06,
+          "y": 0.62,
+          "w": 0.88,
+          "h": 0.24
+        },
+        "detected_bbox": {
+          "x": 0.06,
+          "y": 0.62,
+          "w": 0.88,
+          "h": 0.24
+        }
+      },
+      {
+        "name": "picked_area_anchor",
+        "confidence": 1.0,
+        "expected_bbox": {
+          "x": 0.05,
+          "y": 0.185,
+          "w": 0.9,
+          "h": 0.36
+        },
+        "detected_bbox": {
+          "x": 0.05,
+          "y": 0.185,
+          "w": 0.9,
+          "h": 0.36
+        }
+      }
+    ],
+    "warnings": [],
+    "timings_ms": {
+      "total": 0.316
+    }
+  }
+}

@@ -1,0 +1,368 @@
+[
+  {
+    "entity_id": "hero_anti_mage",
+    "type": "hero",
+    "english": "Anti-Mage",
+    "chinese": "反法师",
+    "aliases_sample": [
+      "AM",
+      "Anti-Mage",
+      "anti-mage",
+      "anti_mage",
+      "反法"
+    ],
+    "search_tokens_sample": [
+      "anti",
+      "mage",
+      "反",
+      "师",
+      "法"
+    ]
+  },
+  {
+    "entity_id": "hero_axe",
+    "type": "hero",
+    "english": "Axe",
+    "chinese": "斧王",
+    "aliases_sample": [
+      "Axe",
+      "FW",
+      "axe",
+      "斧王"
+    ],
+    "search_tokens_sample": [
+      "axe",
+      "斧",
+      "王"
+    ]
+  },
+  {
+    "entity_id": "hero_bane",
+    "type": "hero",
+    "english": "Bane",
+    "chinese": "梦魇",
+    "aliases_sample": [
+      "Bane",
+      "bane",
+      "梦魇"
+    ],
+    "search_tokens_sample": [
+      "bane",
+      "梦",
+      "魇"
+    ]
+  },
+  {
+    "entity_id": "hero_bloodseeker",
+    "type": "hero",
+    "english": "Bloodseeker",
+    "chinese": "血魔",
+    "aliases_sample": [
+      "BS",
+      "Bloodseeker",
+      "bloodseeker",
+      "血熊",
+      "血魔"
+    ],
+    "search_tokens_sample": [
+      "bloodseeker",
+      "血",
+      "魔"
+    ]
+  },
+  {
+    "entity_id": "hero_crystal_maiden",
+    "type": "hero",
+    "english": "Crystal Maiden",
+    "chinese": "水晶室女",
+    "aliases_sample": [
+      "CM",
+      "Crystal Maiden",
+      "crystal maiden",
+      "crystal_maiden",
+      "室女"
+    ],
+    "search_tokens_sample": [
+      "crystal",
+      "maiden",
+      "女",
+      "室",
+      "晶"
+    ]
+  },
+  {
+    "entity_id": "hero_drow_ranger",
+    "type": "hero",
+    "english": "Drow Ranger",
+    "chinese": "哨兵",
+    "aliases_sample": [
+      "DW",
+      "Drow Ranger",
+      "drow ranger",
+      "drow_ranger",
+      "哨兵"
+    ],
+    "search_tokens_sample": [
+      "drow",
+      "ranger",
+      "兵",
+      "哨"
+    ]
+  },
+  {
+    "entity_id": "hero_earthshaker",
+    "type": "hero",
+    "english": "Earthshaker",
+    "chinese": "地卜师",
+    "aliases_sample": [
+      "ES",
+      "Earthshaker",
+      "earthshaker",
+      "地卜师",
+      "地震"
+    ],
+    "search_tokens_sample": [
+      "earthshaker",
+      "卜",
+      "地",
+      "师"
+    ]
+  },
+  {
+    "entity_id": "hero_juggernaut",
+    "type": "hero",
+    "english": "Juggernaut",
+    "chinese": "骑士",
+    "aliases_sample": [
+      "Juggernaut",
+      "juggernaut",
+      "裁判",
+      "骑士"
+    ],
+    "search_tokens_sample": [
+      "juggernaut",
+      "士",
+      "骑"
+    ]
+  },
+  {
+    "entity_id": "hero_mirana",
+    "type": "hero",
+    "english": "Mirana",
+    "chinese": "米拉娜",
+    "aliases_sample": [
+      "Mirana",
+      "mirana",
+      "箭头妹",
+      "米拉",
+      "米拉娜"
+    ],
+    "search_tokens_sample": [
+      "mirana",
+      "娜",
+      "拉",
+      "米"
+    ]
+  },
+  {
+    "entity_id": "hero_morphling",
+    "type": "hero",
+    "english": "Morphling",
+    "chinese": "变体精灵",
+    "aliases_sample": [
+      "Morph",
+      "Morphling",
+      "morphling",
+      "变体",
+      "变体精灵"
+    ],
+    "search_tokens_sample": [
+      "morphling",
+      "体",
+      "变",
+      "灵",
+      "精"
+    ]
+  },
+  {
+    "entity_id": "hero_shadow_fiend",
+    "type": "hero",
+    "english": "Shadow Fiend",
+    "chinese": "影魔",
+    "aliases_sample": [
+      "SF",
+      "Shadow Fiend",
+      "shadow fiend",
+      "shadow_fiend",
+      "幽鬼"
+    ],
+    "search_tokens_sample": [
+      "fiend",
+      "shadow",
+      "影",
+      "魔"
+    ]
+  },
+  {
+    "entity_id": "hero_phantom_lancer",
+    "type": "hero",
+    "english": "Phantom Lancer",
+    "chinese": "幻影长枪手",
+    "aliases_sample": [
+      "PL",
+      "Phantom Lancer",
+      "phantom lancer",
+      "phantom_lancer",
+      "幻影"
+    ],
+    "search_tokens_sample": [
+      "lancer",
+      "phantom",
+      "幻",
+      "影",
+      "手"
+    ]
+  },
+  {
+    "entity_id": "hero_puck",
+    "type": "hero",
+    "english": "Puck",
+    "chinese": "帕克",
+    "aliases_sample": [
+      "Puck",
+      "puck",
+      "帕克",
+      "精灵龙"
+    ],
+    "search_tokens_sample": [
+      "puck",
+      "克",
+      "帕"
+    ]
+  },
+  {
+    "entity_id": "hero_pudge",
+    "type": "hero",
+    "english": "Pudge",
+    "chinese": "屠夫",
+    "aliases_sample": [
+      "Pudge",
+      "pudge",
+      "大胖",
+      "屠夫",
+      "胖子"
+    ],
+    "search_tokens_sample": [
+      "pudge",
+      "夫",
+      "屠"
+    ]
+  },
+  {
+    "entity_id": "hero_razor",
+    "type": "hero",
+    "english": "Razor",
+    "chinese": "雷兹",
+    "aliases_sample": [
+      "Razor",
+      "razor",
+      "电狐狸",
+      "雷兹"
+    ],
+    "search_tokens_sample": [
+      "razor",
+      "兹",
+      "雷"
+    ]
+  },
+  {
+    "entity_id": "hero_sand_king",
+    "type": "hero",
+    "english": "Sand King",
+    "chinese": "沙王",
+    "aliases_sample": [
+      "SK",
+      "Sand King",
+      "sand king",
+      "sand_king",
+      "沙王"
+    ],
+    "search_tokens_sample": [
+      "king",
+      "sand",
+      "沙",
+      "王"
+    ]
+  },
+  {
+    "entity_id": "hero_storm_spirit",
+    "type": "hero",
+    "english": "Storm Spirit",
+    "chinese": "风暴之灵",
+    "aliases_sample": [
+      "SS",
+      "Storm Spirit",
+      "storm spirit",
+      "storm_spirit",
+      "风暴"
+    ],
+    "search_tokens_sample": [
+      "spirit",
+      "storm",
+      "之",
+      "暴",
+      "灵"
+    ]
+  },
+  {
+    "entity_id": "hero_sven",
+    "type": "hero",
+    "english": "Sven",
+    "chinese": "剑圣",
+    "aliases_sample": [
+      "Sven",
+      "sven",
+      "剑圣"
+    ],
+    "search_tokens_sample": [
+      "sven",
+      "剑",
+      "圣"
+    ]
+  },
+  {
+    "entity_id": "hero_tiny",
+    "type": "hero",
+    "english": "Tiny",
+    "chinese": "小小",
+    "aliases_sample": [
+      "Tiny",
+      "tiny",
+      "小小"
+    ],
+    "search_tokens_sample": [
+      "tiny",
+      "小"
+    ]
+  },
+  {
+    "entity_id": "hero_vengeful_spirit",
+    "type": "hero",
+    "english": "Vengeful Spirit",
+    "chinese": "复仇之魂",
+    "aliases_sample": [
+      "VS",
+      "Vengeful Spirit",
+      "vengeful spirit",
+      "vengeful_spirit",
+      "复仇之魂"
+    ],
+    "search_tokens_sample": [
+      "spirit",
+      "vengeful",
+      "之",
+      "仇",
+      "复"
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "success": false,
+  "regions": {},
+  "slots": [],
+  "diagnostics": {
+    "success": false,
+    "error_code": "S03_UNSUPPORTED_ASPECT_RATIO",
+    "error_message": "unsupported_aspect_ratio",
+    "stage": "profile_select",
+    "input_meta": {
+      "width": 2000,
+      "height": 2000,
+      "channels": 3,
+      "format": "ppm",
+      "file_size_bytes": 23,
+      "source_file": "/Users/haoxin/claude_projects/dota_coach/data/raw/s03_samples/sample_bad_aspect.ppm"
+    },
+    "profile": {
+      "candidate_profiles": [
+        "1080p",
+        "1440p",
+        "4k"
+      ]
+    },
+    "anchor_findings": [],
+    "warnings": [],
+    "timings_ms": {
+      "total": 1.262
+    }
+  }
+}

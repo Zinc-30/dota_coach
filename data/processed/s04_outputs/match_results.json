@@ -1,0 +1,219 @@
+{
+  "success": true,
+  "total_slots": 26,
+  "needs_review_count": 2,
+  "needs_review_slots": [
+    "ability_pool_2",
+    "ability_pool_3"
+  ],
+  "results": [
+    {
+      "slot_key": "ability_pool_1",
+      "entity_id": "ability_anti_mage_mana_break",
+      "confidence": 0.92,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_2",
+      "entity_id": "ability_puck_illusory_orb",
+      "confidence": 0.65,
+      "confidence_level": "LOW",
+      "needs_review": true,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_3",
+      "entity_id": null,
+      "confidence": 0.15,
+      "confidence_level": "UNKNOWN",
+      "needs_review": true,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_4",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.9,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_5",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.95,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_6",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.99,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_7",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.94,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_8",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.93,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_9",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.9,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_10",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.93,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_11",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.9,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_12",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.93,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_13",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.93,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_14",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.95,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_15",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.92,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "ability_pool_16",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.99,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_1",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.96,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_2",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.91,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_3",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.95,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_4",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.88,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_5",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.87,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_6",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.98,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_7",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.86,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_8",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.91,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_9",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.94,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    },
+    {
+      "slot_key": "picked_slot_10",
+      "entity_id": "ability_axe_battle_hunger",
+      "confidence": 0.87,
+      "confidence_level": "HIGH",
+      "needs_review": false,
+      "raw_score_detail": {}
+    }
+  ]
+}

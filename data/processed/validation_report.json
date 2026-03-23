@@ -1,0 +1,44 @@
+{
+  "summary": {
+    "total_entities": 3092,
+    "heroes_count": 127,
+    "abilities_count": 2965,
+    "status": "PASS_WITH_WARNINGS"
+  },
+  "issues": {
+    "duplicate_ids_count": 0,
+    "missing_fields_count": 0,
+    "missing_chinese_names_count": 3069
+  },
+  "details": {
+    "duplicate_ids": [],
+    "missing_fields": [],
+    "missing_chinese_names": [
+      {
+        "entity_id": "hero_kunkka",
+        "canonical_name_en": "Kunkka",
+        "canonical_name_zh": "Kunkka(待补充)"
+      },
+      {
+        "entity_id": "hero_lina",
+        "canonical_name_en": "Lina",
+        "canonical_name_zh": "Lina(待补充)"
+      },
+      {
+        "entity_id": "hero_lion",
+        "canonical_name_en": "Lion",
+        "canonical_name_zh": "Lion(待补充)"
+      },
+      {
+        "entity_id": "hero_shadow_shaman",
+        "canonical_name_en": "Shadow Shaman",
+        "canonical_name_zh": "Shadow Shaman(待补充)"
+      },
+      {
+        "entity_id": "hero_slardar",
+        "canonical_name_en": "Slardar",
+        "canonical_name_zh": "Slardar(待补充)"
+      }
+    ]
+  }
+}
