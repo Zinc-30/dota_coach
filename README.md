@@ -79,11 +79,17 @@ cd frontend && npm install && cd ..
 # 终端 1: 启动后端
 uv run python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000
 
-# 终端 2: 启动前端
-cd frontend && npm run dev
+# 终端 2: 启动前端（正常启动）
+cd frontend
+npm run dev
+
+# 如果提示 3000 端口被占用，改用以下命令（自动杀旧进程再启动）
+npm run dev:fresh
 ```
 
 浏览器访问 `http://localhost:3000`。
+
+> **提示：** 若要彻底避免端口残留，可在关闭 Cursor 前手动执行 `cd frontend && npx kill-port 3000`；或直接关闭终端面板中的前端进程（Ctrl+C）。
 
 ### 运行测试
 
@@ -210,7 +216,9 @@ uv run python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000
 # 启动前端 (另开终端)
 cd frontend
 npm install
-npm run dev
+npm run dev          # 正常启动
+# 端口被占时改用:
+npm run dev:fresh    # 自动杀掉 3000 端口旧进程再启动
 ```
 
 ### Windows 注意事项

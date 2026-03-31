@@ -16,6 +16,7 @@ import time
 
 from .anchor_registry import (
     BBoxPct,
+    DirectSlot,
     RESOLUTION_PROFILES,
     ProfileSelectionError,
     select_profile,
@@ -390,20 +391,28 @@ class ROILocator:
         scale_delta = abs(w_scale - h_scale)
         anchor_confidence = max(0.0, min(1.0, 1.0 - scale_delta))
 
-        diagnostics.anchor_findings = [
-            AnchorFinding(
-                name="ability_pool_anchor",
-                confidence=round(anchor_confidence, 6),
-                expected_bbox=_bbox_pct_to_dict(profile.regions["ability_pool"]),
-                detected_bbox=_bbox_pct_to_dict(profile.regions["ability_pool"]),
-            ),
-            AnchorFinding(
-                name="picked_area_anchor",
-                confidence=round(anchor_confidence, 6),
-                expected_bbox=_bbox_pct_to_dict(profile.regions["picked_area"]),
-                detected_bbox=_bbox_pct_to_dict(profile.regions["picked_area"]),
-            ),
-        ]
+        # Build anchor findings from available regions (may be empty if using direct slots only).
+        anchor_findings = []
+        for region_name in ("ability_pool", "picked_area"):
+            if region_name in profile.regions:
+                anchor_findings.append(
+                    AnchorFinding(
+                        name=f"{region_name}_anchor",
+                        confidence=round(anchor_confidence, 6),
+                        expected_bbox=_bbox_pct_to_dict(profile.regions[region_name]),
+                        detected_bbox=_bbox_pct_to_dict(profile.regions[region_name]),
+                    )
+                )
+        if not anchor_findings:
+            anchor_findings.append(
+                AnchorFinding(
+                    name="profile_anchor",
+                    confidence=round(anchor_confidence, 6),
+                    expected_bbox={"x": 0.0, "y": 0.0, "w": 1.0, "h": 1.0},
+                    detected_bbox={"x": 0.0, "y": 0.0, "w": 1.0, "h": 1.0},
+                )
+            )
+        diagnostics.anchor_findings = anchor_findings
 
         if anchor_confidence < 0.85:
             diagnostics.warnings.append("profile_scale_mismatch")
@@ -436,6 +445,25 @@ class ROILocator:
                 continue
             region_slots = self._generate_slots(region_key, region_bbox, layout, width, height)
             slots.extend(region_slots)
+
+        # Process absolute direct slots (player panels, etc.)
+        for direct_slot in profile.direct_slots:
+            bbox_dict = _bbox_pct_to_dict(direct_slot.bbox)
+            if not _is_valid_bbox_pct(bbox_dict):
+                diagnostics.warnings.append(f"invalid_direct_slot:{direct_slot.slot_key}")
+                continue
+            roi_pixels = _bbox_pct_to_pixels(bbox_dict, width, height)
+            if roi_pixels["w"] <= 0 or roi_pixels["h"] <= 0:
+                diagnostics.warnings.append(f"empty_direct_slot:{direct_slot.slot_key}")
+                continue
+            slots.append(
+                SlotROI(
+                    slot_key=direct_slot.slot_key,
+                    region_key=direct_slot.region_key,
+                    bbox=bbox_dict,
+                    roi=roi_pixels,
+                )
+            )
 
         if not slots:
             diagnostics.success = False

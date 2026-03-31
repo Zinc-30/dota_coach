@@ -3,7 +3,7 @@ S02/S05 Support - Entity Search API
 """
 from fastapi import APIRouter, Query
 from typing import Optional, List, Dict, Any, Tuple
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 import json
 import os
 from pathlib import Path
@@ -24,6 +24,23 @@ class SearchResponse(BaseModel):
 
 
 router = APIRouter()
+
+# Steam CDN（与客户端 DOTA2 内资源一致）
+_HERO_ICON_TMPL = (
+    "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/{key}.png"
+)
+_ABILITY_ICON_TMPL = (
+    "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/abilities/{key}_lg.png"
+)
+
+
+def _steam_icon_url(entity_id: str, entity_type: str) -> str:
+    if entity_type == "hero" and entity_id.startswith("hero_"):
+        return _HERO_ICON_TMPL.format(key=entity_id[len("hero_") :])
+    if entity_type == "ability" and entity_id.startswith("ability_"):
+        return _ABILITY_ICON_TMPL.format(key=entity_id[len("ability_") :])
+    return ""
+
 
 # -----------------------------------------------------------------------------
 # Entity Data Loading
@@ -166,3 +183,67 @@ async def search_entities(
         results=results,
         total=len(results)  # Returning total matching before limit helps frontend know if there are more
     )
+
+
+# -----------------------------------------------------------------------------
+# Batch resolve (for confirmation UI: 中文名 + 图标)
+# -----------------------------------------------------------------------------
+class ResolveRequest(BaseModel):
+    entity_ids: List[str] = Field(..., max_length=512, description="去重后的 entity_id 列表")
+
+
+class ResolvedEntityOut(BaseModel):
+    entity_id: str
+    entity_type: str
+    canonical_name_en: str
+    canonical_name_zh: str
+    icon_url: str
+
+
+class ResolveResponse(BaseModel):
+    entities: List[ResolvedEntityOut]
+
+
+@router.post("/entities/resolve", response_model=ResolveResponse)
+async def resolve_entities(body: ResolveRequest) -> ResolveResponse:
+    """
+    批量解析 entity_id → 展示用中文/英文名 + Steam 图标 URL。
+    """
+    entities_map = get_entities()
+    seen: set = set()
+    out: List[ResolvedEntityOut] = []
+
+    for raw_id in body.entity_ids:
+        eid = (raw_id or "").strip()
+        if not eid or eid == "unknown" or eid in seen:
+            continue
+        seen.add(eid)
+
+        row = entities_map.get(eid)
+        if row:
+            et = row.get("entity_type") or "unknown"
+            icon = _steam_icon_url(eid, et)
+            out.append(
+                ResolvedEntityOut(
+                    entity_id=eid,
+                    entity_type=et,
+                    canonical_name_en=row.get("canonical_name_en") or "",
+                    canonical_name_zh=row.get("canonical_name_zh") or "",
+                    icon_url=icon,
+                )
+            )
+        else:
+            # 未知 ID：仍尝试按前缀生成图标（兼容旧 mock / 截断 ID）
+            et = "hero" if eid.startswith("hero_") else ("ability" if eid.startswith("ability_") else "unknown")
+            icon = _steam_icon_url(eid, et) if et != "unknown" else ""
+            out.append(
+                ResolvedEntityOut(
+                    entity_id=eid,
+                    entity_type=et,
+                    canonical_name_en=eid,
+                    canonical_name_zh=eid,
+                    icon_url=icon,
+                )
+            )
+
+    return ResolveResponse(entities=out)

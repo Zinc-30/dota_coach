@@ -35,6 +35,17 @@ export interface SearchResult {
   score: number; // 0.0 - 1.0
 }
 
+/**
+ * POST /api/v1/entities/resolve 返回项（及本地降级）
+ */
+export interface ResolvedEntityDisplay {
+  entity_id: string;
+  entity_type: 'hero' | 'ability';
+  canonical_name_en: string;
+  canonical_name_zh: string;
+  icon_url: string;
+}
+
 // ============================================================================
 // 识别输出类型（来自 S03/S04/S05）
 // ============================================================================

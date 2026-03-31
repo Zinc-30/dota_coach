@@ -24,3 +24,6 @@ Thumbs.db
 
 # uv
 uv.lock
+
+# Steam 图标缓存（运行时下载）
+data/raw/icon_cache/
