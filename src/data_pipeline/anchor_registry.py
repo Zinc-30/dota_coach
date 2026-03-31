@@ -167,14 +167,15 @@ def _build_center_pool_slots() -> List[DirectSlot]:
         DirectSlot('ultimate_2_5', 'ult_pool', BBoxPct(0.557813, 0.24213,  0.032813, 0.05787 )),
         DirectSlot('ultimate_2_6', 'ult_pool', BBoxPct(0.606771, 0.24213,  0.033333, 0.057407)),
         # ----- 标准技能第1行（英雄+6技能+英雄） -----
-        DirectSlot('pool_hero_left_1',  'pool_heroes_left',  BBoxPct(0.322396, 0.29213,  0.044531, 0.070833)),
+        # pool_hero row-1: 使用放大搜索框，依赖 _refine_crop 精修定位
+        DirectSlot('pool_hero_left_1',  'pool_heroes_left',  BBoxPct(0.314656, 0.308667, 0.060010, 0.089148)),
         DirectSlot('std_ability_1_1',   'std_pool',          BBoxPct(0.371354, 0.308796, 0.03724,  0.052315)),
         DirectSlot('std_ability_1_2',   'std_pool',          BBoxPct(0.417969, 0.315741, 0.030469, 0.04537 )),
         DirectSlot('std_ability_1_3',   'std_pool',          BBoxPct(0.458594, 0.315741, 0.029948, 0.04537 )),
         DirectSlot('std_ability_1_4',   'std_pool',          BBoxPct(0.51276,  0.316204, 0.029687, 0.044907)),
         DirectSlot('std_ability_1_5',   'std_pool',          BBoxPct(0.552865, 0.316204, 0.030208, 0.044907)),
         DirectSlot('std_ability_1_6',   'std_pool',          BBoxPct(0.59349,  0.318981, 0.028125, 0.04213 )),
-        DirectSlot('pool_hero_right_1', 'pool_heroes_right', BBoxPct(0.635677, 0.29213,  0.042448, 0.070833)),
+        DirectSlot('pool_hero_right_1', 'pool_heroes_right', BBoxPct(0.628979, 0.285981, 0.063000, 0.112000)),
         # ----- 标准技能第2行 -----
         DirectSlot('pool_hero_left_2',  'pool_heroes_left',  BBoxPct(0.31875,  0.375926, 0.033333, 0.049537)),
         DirectSlot('std_ability_2_1',   'std_pool',          BBoxPct(0.373958, 0.376389, 0.032031, 0.047222)),

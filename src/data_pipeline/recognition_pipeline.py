@@ -74,8 +74,9 @@ def _refine_crop(roi_bgr: "np.ndarray") -> "np.ndarray":
     bw = min(w - bx, bw + _REFINE_PAD * 2)
     bh = min(h - by, bh + _REFINE_PAD * 2)
 
-    # 精确区域至少保留原始的 30%（防止过度裁剪）
-    if bw * bh < total_pixels * 0.30:
+    # 精确区域至少保留原始的 15%（防止过度裁剪）
+    # 注: 第1行英雄池使用放大搜索框，实际图标可能仅占搜索框 20-25%
+    if bw * bh < total_pixels * 0.15:
         return roi_bgr
 
     return roi_bgr[by : by + bh, bx : bx + bw]
