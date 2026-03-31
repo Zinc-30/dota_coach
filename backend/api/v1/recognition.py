@@ -37,7 +37,8 @@ class DraftState(BaseModel):
     patch_version: str
     player_slot: int
     available_abilities: list
-    picked_by_player: dict
+    picked_abilities: dict = {}
+    picked_by_player: dict = {}
     hero_by_player: dict
     current_turn_player: int
     confidence_by_slot: dict

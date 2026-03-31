@@ -287,7 +287,24 @@ def _assemble_draft_dict(
                         needs_review_slots.append(sk)
             picked_abilities[pk] = abilities
 
-    # candidate_pool confidence
+    # candidate_pool confidence (ability pool slots: ultimate + std_ability)
+    for row in range(1, 3):
+        for col in range(1, 7):
+            key = f"ultimate_{row}_{col}"
+            d = slots.get(key)
+            if d:
+                confidence_by_slot[key] = float(d.get("confidence", 0.0))
+                if d.get("needs_review"):
+                    needs_review_slots.append(key)
+    for row in range(1, 7):
+        for col in range(1, 7):
+            key = f"std_ability_{row}_{col}"
+            d = slots.get(key)
+            if d:
+                confidence_by_slot[key] = float(d.get("confidence", 0.0))
+                if d.get("needs_review"):
+                    needs_review_slots.append(key)
+    # 旧 ability_pool_N 兜底
     for i in range(1, 17):
         key = f"ability_pool_{i}"
         d = slots.get(key)

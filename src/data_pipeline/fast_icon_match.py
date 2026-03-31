@@ -127,6 +127,18 @@ class FastIconMatcher:
 
         threshold = float(os.environ.get("DOTA_COACH_MATCH_THRESHOLD", "0.35"))
         gap_min = float(os.environ.get("DOTA_COACH_MATCH_GAP_MIN", "0.02"))
+        empty_threshold = float(os.environ.get("DOTA_COACH_EMPTY_THRESHOLD", "0.20"))
+
+        # 极低分数视为空槽：没有有效图标内容
+        if top1 < empty_threshold:
+            return IconMatchResult(
+                slot_id=slot_key,
+                entity_id=None,
+                confidence=top1,
+                confidence_level=ConfidenceLevel.UNKNOWN,
+                needs_review=False,
+                raw_score_detail={"top1": top1, "top2": top2, "gap": gap, "empty_slot": True},
+            )
 
         needs_review = top1 < threshold or gap < gap_min
         if top1 >= 0.55:
